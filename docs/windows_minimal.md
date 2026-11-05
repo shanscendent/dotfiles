@@ -14,11 +14,41 @@ These programs are available as portable binaries, just download the official re
 
 ## Terminal (Windows Terminal)
 
-```json
+```jsonc
 {
   "copyFormatting": "none",
   "copyOnSelect": true,
   "tabSwitcherMode": "inOrder",
+  "actions": [
+    {
+      "command": {
+        "action": "wt",
+        "commandline": "nt ; sp -V -s 0.67 ; sp -V -s 0.5",
+      },
+      "id": "User.wt.3Col",
+    },
+    {
+      "command": {
+        "action": "wt",
+        "commandline": "nt ; sp -V -s 0.75 ; sp -V -s 0.67 ; sp -V -s 0.5",
+      },
+      "id": "User.wt.4Col",
+    },
+    {
+      "command": {
+        "action": "wt",
+        "commandline": "nt ; sp -V ; sp -H ; mf left ; sp -H",
+      },
+      "id": "User.wt.2x2Grid",
+    },
+    {
+      "command": {
+        "action": "wt",
+        "commandline": "nt ; sp -V -s 0.67 ; sp -V -s 0.5 ; sp -H ; mf left ; sp -H ; mf left ; sp -H",
+      },
+      "id": "User.wt.2x3Grid",
+    },
+  ],
   "keybindings": [
     { "id": "Terminal.CopyToClipboard", "keys": "ctrl+shift+c" },
     { "id": "Terminal.PasteFromClipboard", "keys": "ctrl+shift+v" },
@@ -30,8 +60,44 @@ These programs are available as portable binaries, just download the official re
     { "id": "Terminal.SwitchToTab5", "keys": "alt+6" },
     { "id": "Terminal.SwitchToTab6", "keys": "alt+7" },
     { "id": "Terminal.SwitchToTab7", "keys": "alt+8" },
-    { "id": "Terminal.SwitchToTab8", "keys": "alt+9" }
-  ]
+    { "id": "Terminal.SwitchToTab8", "keys": "alt+9" },
+    {
+      "id": "Terminal.ToggleBroadcastInput",
+      "keys": "alt+shift+b",
+    },
+    {
+      "id": "Terminal.TogglePaneZoom",
+      "keys": "alt+shift+\\",
+    },
+    {
+      "id": "User.wt.3Col",
+      "keys": "alt+shift+3",
+    },
+    {
+      "id": "User.wt.4Col",
+      "keys": "alt+shift+4",
+    },
+    {
+      "id": "User.wt.2x2Grid",
+      "keys": "alt+shift+5",
+    },
+    {
+      "id": "User.wt.2x3Grid",
+      "keys": "alt+shift+6",
+    },
+  ],
+  "profiles": {
+    "list": [
+      {
+        "altGrAliasing": false,
+        "cursorShape": "filledBox",
+        "showMarksOnScrollbar": true,
+        "snapOnInput": true,
+        "startingDirectory": "%USERPROFILE%",
+        "useAcrylic": false,
+      },
+    ],
+  },
 }
 ```
 
