@@ -55,6 +55,7 @@ on-window-detected = [
 
     # Workspace C - Call
     { if = 'test %{app-bundle-id} = Cisco-Systems.Spark', run = 'move-node-to-workspace C' },
+    { if = 'test %{app-bundle-id} = com.microsoft.teams2', run = 'move-node-to-workspace C' },
 ]
 
 # 'main' binding mode declaration
