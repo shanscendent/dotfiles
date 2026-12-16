@@ -130,6 +130,8 @@ ctrl-alt-cmd-6 = 'workspace 6'
 ctrl-alt-cmd-7 = 'workspace 7'
 ctrl-alt-cmd-8 = 'workspace 8'
 ctrl-alt-cmd-9 = 'workspace 9'
+ctrl-alt-cmd-c = 'workspace C'
+ctrl-alt-cmd-g = 'workspace G'
 
 # See: https://nikitabobko.github.io/AeroSpace/commands#move-node-to-workspace
 ctrl-alt-cmd-shift-1 = 'move-node-to-workspace 1'
@@ -141,6 +143,8 @@ ctrl-alt-cmd-shift-6 = 'move-node-to-workspace 6'
 ctrl-alt-cmd-shift-7 = 'move-node-to-workspace 7'
 ctrl-alt-cmd-shift-8 = 'move-node-to-workspace 8'
 ctrl-alt-cmd-shift-9 = 'move-node-to-workspace 9'
+ctrl-alt-cmd-shift-c = 'move-node-to-workspace C'
+ctrl-alt-cmd-shift-g = 'move-node-to-workspace G'
 
 # See: https://nikitabobko.github.io/AeroSpace/commands#workspace-back-and-forth
 ctrl-alt-cmd-tab = 'workspace-back-and-forth'
@@ -151,7 +155,7 @@ ctrl-alt-cmd-backtick = 'move-node-to-monitor --wrap-around next --focus-follows
 ctrl-alt-cmd-shift-semicolon = 'mode service'
 
 # reload config
-ctrl-alt-cmd-g = 'reload-config'
+ctrl-alt-cmd-shift-r = 'reload-config'
 
 # toggle layout
 ctrl-alt-cmd-t = 'layout tiles accordion'
@@ -206,6 +210,9 @@ run = 'move-node-to-workspace 5'
 [[on-window-detected]]
 if.app-id = 'com.spotify.client'
 run = 'move-node-to-workspace 6'
+[[on-window-detected]]
+if.app-id = 'com.google.GeminiMacOS'
+run = 'move-node-to-workspace G'
 
 # 'service' binding mode declaration.
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
@@ -245,4 +252,6 @@ l = 'resize smart +50'
 4 = 'main'
 5 = 'main'
 6 = 'main'
+C = 'main'
+G = 'main'
 7 = 'secondary'
