@@ -1,12 +1,17 @@
 #!/bin/zsh
 
+# copy paste scripts
+# source ${ZDOTDIR:-$HOME}/.antidote/antidote.zsh
+# antidote purge ocodo/ollama_zsh_completion
+
 getantidote/use-omz
 ohmyzsh/ohmyzsh path:lib
 
 # Completions
 zsh-users/zsh-completions kind:fpath path:src
 aloxaf/fzf-tab
-ocodo/ollama_zsh_completion
+# add again if you need completion for these utilities
+# ocodo/ollama_zsh_completion
 
 # Utilities
 zshzoo/macos conditional:is-macos
